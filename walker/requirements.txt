@@ -14,7 +14,7 @@ h11==0.16.0
     # via httpcore
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via media-cover-art
 idna==3.20
     # via
@@ -27,7 +27,7 @@ pydantic==2.14.4
     #   media-cover-art
 pydantic-core==2.50.5
     # via pydantic
-pymongo==4.20.1
+pymongo==4.20.2
     # via
     #   convert-to-h265
     #   media-cover-art

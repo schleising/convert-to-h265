@@ -19,7 +19,7 @@ certifi==2026.11.20
     #   requests
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 cryptography==50.0.2
     # via
@@ -38,7 +38,7 @@ http-ece==1.2.1
     # via pywebpush
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via media-cover-art
 idna==3.20
     # via
@@ -67,7 +67,7 @@ pydantic-core==2.50.5
     # via pydantic
 pyee==16.1.0
     # via python-ffmpeg
-pymongo==4.20.1
+pymongo==4.20.2
     # via
     #   convert-to-h265
     #   media-cover-art
